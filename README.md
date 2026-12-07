@@ -30,7 +30,7 @@ About 20 years in CRM and cloud software, on Salesforce since 2013, in architect
 ### Credentials
 - Salesforce: Platform Data Architect, Agentforce Specialist, Advanced Administrator, Administrator, Platform App Builder, Marketing Cloud Engagement Specialist
 - Google Project Management certificate
-- B.A. in Computer Science, Hebrew University of Jerusalem
+- Studied in Paris, France
 
 ---
 

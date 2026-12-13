@@ -22,8 +22,18 @@ About 20 years in CRM and cloud software, on Salesforce since 2013, in architect
 ---
 
 ### Featured projects
-- **[salesforce-devops](https://github.com/leadlike/salesforce-devops)**: a generic, vendor-neutral four-environment model (Sandbox, QA, UAT, Production) for secure environment continuity in self-hosted setups, with a Node.js reference implementation.
-- **[salesforce-file-import](https://github.com/leadlike/salesforce-file-import)**: a reference implementation for validating, importing and reconciling documents in Salesforce with configurable mappings and synthetic data (in progress).
+| Project | What it is | Status |
+|---|---|---|
+| [salesforce-devops](https://github.com/leadlike/salesforce-devops) | An environment-continuity reference for Salesforce teams on self-hosted CI/CD: safe delivery, identity recovery and post-refresh verification. It uses an illustrative four-environment workflow (Sandbox, QA, UAT, Production); this is an example, not a mandatory four-environment architecture. | Early; two chapters implemented with offline tests (see its verification matrix) |
+| [sprintdriven](https://github.com/leadlike/sprintdriven) | A spec-driven delivery framework for Salesforce teams: roles, procedures, specifications, schemas and agent definitions. | Version 0.1.0; unit tests and validation documented |
+| [fastcall-voice-agent-architecture](https://github.com/leadlike/fastcall-voice-agent-architecture) | A voice-agent architecture on Asterisk, ElevenLabs and Gemini, with a post-call QA loop. | Reference architecture |
+
+### Experiments
+- [ogen-core](https://github.com/leadlike/ogen-core): a risk gateway and paper-trading adapter. Paper trading only.
+- [a-founder-for-good](https://github.com/leadlike/a-founder-for-good): a documented list of free tiers and offers, with sources.
+
+### Other repositories
+Historical projects and placeholders; see each repository's status.
 
 ---
 
